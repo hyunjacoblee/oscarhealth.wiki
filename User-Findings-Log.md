@@ -61,19 +61,30 @@ On Our Product:
 Background: 
 Frederick Muench, PhD, is the director of Digital Health Interventions at Northwell Health in Behavioral Health and Psychiatry. Fred is a clinical psychologist who focuses on digital health research and implementation to help understand self-regulation failures and how to intervene at the right moments with special emphasis on its application in the addictions. http://www.feinsteininstitute.org/our-researchers/frederick-muench-phd/
 
-* He suggested speaking with Tanzeem, Co-founder of HealthRhythms.
-* He recommended conducting research on existing apps and their functionalities.
+On Our Product: 
 * His thoughts on engaging informal caregivers:
   * Not a lot of apps for mental health engage informal caregivers. 
-  *Concerned about truthfulness of data informal caregivers provide. 
-* He challenged us to think about how many times patients and their informal caregivers are prompted to use the app. 
+  * Concerned about truthfulness of data informal caregivers provide. 
+  * Informal caregivers of bipolar and schizophrenic patients are motivated to help. We can use their level of motivation. 
+
+His thoughts on the provider side:
 * He expressed concerns about getting the doctor to use the app given their time constraint and the ample amount of existing data. So he thinks targeting patient and their informal caregivers as main users might be more productive. 
-* Informal caregivers of bipolar and schizophrenic patients are motivated to help. We can use their level of motivation. 
-* In terms of what to gather from patient and informal caregivers, he suggested thinking about possible predictors of relapses.
-  * interesting things to look at: how many times they call other people, change in speech
-  * Care coordinators may be more interested in using the app and looking at patients’ triggers.
-* The adoption of medical technologies and applications is very slow. 
-  * Currently, the systems are not set up to integrate third-party technologies.
-* The scope of the app (bipolar) may be too narrow for the doctor to be interested in using the app specifically. * Catering to more mental health conditions may incentivize them to use the app. 
+  * The scope of the app (bipolar) may be too narrow for the doctor to be interested in using the app specifically. Catering to more mental health conditions may incentivize them to use the app. 
+  * Specialists who deal with these type of high-risk patients on a regular basis would be more interested, rather than a typical psychiatrist who may also see people who are less at risk (people with anxiety and depression). 
+  * Providers would be interested in this application for:
+    * High-Risk Patients with potential chance for relapses
+      * Predictors of relapses, such as:
+        * how many times they call other people, impulsive checking of cell phone 
+        * Changes in speech, more superficial conversations
+     * Patients’ triggers
+        * Alcohol, sleep, etc
+     * Patients who have multiple disorders 
+  * The adoption of medical technologies and applications is very slow. 
+    * Currently, the systems are not set up to integrate third party technologies.
+
+What to do Next:
+* He suggested speaking with Tanzeem, Co-founder of HealthRhythms.
+* He recommended conducting research on existing apps and their functionalities.
 * He shared his experience with dealing with the HIPAA compliance issues when he developed his care text messaging system for substance abuse individuals. 
+
 
