@@ -3,7 +3,8 @@
 We received positive feedback from the Cornell Tech alumni, who critiqued our idea and our current product.  
 
 They expressed several concerns with our implementation of the product:
-*They were concerned with the UX of the mockup. In order for this application to be used, there needs to be an extremely low level of entry and friction. 
+*
+They were concerned with the UX of the mockup. In order for this application to be used, there needs to be an extremely low level of entry and friction. 
 (In particular, the patient interface needs to be very easy to navigate. They approved of the idea of using PAM as a mood tracker and journal entry. 
 *We suggested the idea of using an automatic “chatbot” for the informal caregiver interface, which could remind the informal caregiver to put entries and gather more “critical” information through questioning. 
 *There was a concern that this product does not give a two-way relationship between the provider and patient. Instead, the communication comes directly from the patient and informal caregiver side to the provider, and there is no communication on the other end. 
