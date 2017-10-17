@@ -1,3 +1,56 @@
+### 10/16/17
+**Mike Merrill - Data Scientist at Health Rhythms**
+
+Background: Health Rhythms is a NYC startup that measures behavioral rhythms in a non-intrusive way (i.e. passive monitoring) that leads to early detection of mental health changes. Heath Rhythms builds customized solutions for healthcare systems and pharmacies. Direct to consumer applications are currently being built, but not consumer ready. Health Rhythms has been a research-based organization up until this point.
+
+* Regarding our product:
+  * Mike validated our thinking and supported our product.  We discussed what data is most useful to capture from patients and the best way to capture that data. Mike shared an open source framework (AWARE) that we can use to integrate mobile sensing into our system. 
+  * Shared suggestions on how to improve routine or help patients “snap back” into a pre-established routine.
+  * Note of caution. The product will not be perfect. A computer can’t replace psychologist. The Health Rhythm system has a high number of false-positives and vice versa.
+  * EMR integration is critical, but difficult. FDA just approved first method of digital intervention for substance abuse. 
+* Regarding our use case:
+  * Routine is incredibly important for patients suffering from bipolar disorder. To remain stable, clinicians recommend waking up at the same time and eating at the same time everyday.
+  * “Social Rhythm Therapy” is the concept at the core of Health Rhythms and in many ways our proposed product solutions. 
+
+**Reddit Users from /bipolar and /bipolarreddit**
+
+BACKGROUND: Active users from /bipolar and /bipolarreddit subreddits (forums) on the website Reddit. The forums are dedicated to bipolar related issues and serve as online support communities for those affected by bipolar disorder to ask questions, give advice and share experience.
+
+* Regarding our product: 
+  * Generally, the users provided positive feedback on our idea of passively monitoring key data items and minimize manual patient input. One user, however, expressed concerns regarding data protection and privacy.
+  * One user suggested implementing a mechanism to actively engage the user to participate through well-defined questions and reminders rather than expecting the user to go on the app and input data.
+  * One question we frequently received was about the patient’s motivation to use the app. The users’ answers suggested that there are patients who are motivated to take care of themselves.
+  * Some other data items to consider: daily calories intake, hygiene, daily activities, appointment dates, docs notes, work schedule
+  * One user suggested a reflective style account that emphasize progress to cheer up the user on bad days.
+  * Another suggestion was to have a monitoring mechanism for suicide and self harm. 
+
+**Charlotte Elkin - Social Worker at Oscar Health Clinic**
+* GENERAL BACKGROUND: Oscar Health has opened a full-service primary care center located in downtown Brooklyn. They deliver comprehensive primary care for all Oscar Health members, including physicals, check-ups, urgent care services, basic mental health services, and support for complex conditions. 
+* OSCAR HEALTH CLINIC - MENTAL HEALTH BACKGROUND: 
+  * Oscar Health Clinic is has a mental health integrated-care level of 4. 
+    * Level 4: Close Collaboration in a Partly Integrated System
+    * Mental health and other healthcare providers share the same site, and they have some systems in common such as scheduling or charting. 
+    * There are regular face-to-face interactions among primary care and behavioral health providers, coordinated treatment plans for difficult patients, and a basic understanding of each other’s roles and cultures. 
+  * Charlotte regularly interacts with the other primary care physicians in the Oscar Health Clinic. Many of the patients she works with have been referred to her by the clinicians at the clinic. Similarly, she interfaces with the clinicians to ensure that her patients have a positive experience during appointments. 
+    * One of her patients, a rape victim, was going to have a GYN checkup. Charlotte offered to sit in on the appointment in order to give reassurance. 
+* Regarding our product: 
+  * Charlotte was concerned over the liability and responsibility that would result from constant passive monitoring
+    * “What if I don’t catch that one data point that caused a manic episode?”
+    * “Would this put me on call with the patient 24/7?”
+    * “Could there be an intermediate member that facilitates and analyzes this data?”
+  * Something that Charlotte makes clear with her patients is that the ownership is on them to reach out in times of need and make appointments with her. 
+    * This application could cause a role reversal, in which patients could be under the misunderstanding that providers will definitely reach out to them in the event of a serious problem, and it would not be necessary for them to do so.
+  * Regarding technology in general:
+    * Her current means of communication with patients outside of the visit include emails and messaging through the Oscar Health App
+    * She wants to be in contact with patients outside of the office if:
+      * They are at risk for danger
+      * They are at risk for being dangerous to other people 
+    * Any technology is better than nothing
+      * The more people have access to education on mental health, therapeutic services, or wellness information, the better. 
+    * However, technology cannot replace the human interaction that can be extremely successful for the treatment of mental health. She believes that many mental health problems can stem from lack of human interaction, much of which has been caused by the uptake in technology. 
+    * We should technology in order to assess, monitor, and evaluate mental health issues, but we should not use it for treatment purposes. 
+
+
 ### 10/01/17
 **Interview 1: Chip Stine– Oscar Health**
 
