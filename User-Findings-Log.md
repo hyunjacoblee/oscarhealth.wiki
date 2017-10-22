@@ -1,3 +1,5 @@
+### 10/22/17 - Still Adding Content 
+
 ### 10/16/17
 **Mike Merrill - Data Scientist at Health Rhythms**
 
