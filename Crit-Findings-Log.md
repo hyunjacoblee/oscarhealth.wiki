@@ -8,6 +8,7 @@ Here are the key takeaways:
 + Critters suggested the concept of “caring at a distance” (e.g. allowing parents, children, etc. to receive health updates). 
 + They challenged us to come up with ways to make the product add value even when there’s little or no input from the patient. In other words, the product should be able to capture the value of the informal caregiver’s input independently from the patient. 
 + They noted that many informal caregivers find journalling about their experience with bipolar patients therapeutic and suggested making plugins that can receive data from other journal apps.
++ They agreed that the insurance company would be the likely payer of this application. 
 + In order to keep engagement high, they suggested exploring the freemium model and third party APIs such as DopamineLabs.
 + Positive reinforcement can help encourage and maintain the informal caregiver’s engagement.  
 
