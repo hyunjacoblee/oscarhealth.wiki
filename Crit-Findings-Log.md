@@ -10,7 +10,8 @@ Here are the key takeaways:
 + They noted that many informal caregivers find journalling about their experience with bipolar patients therapeutic and suggested making plugins that can receive data from other journal apps.
 + They agreed that the insurance company would be the likely payer of this application. 
 + In order to keep engagement high, they suggested exploring the freemium model and third party APIs such as DopamineLabs.
-+ Positive reinforcement can help encourage and maintain the informal caregiver’s engagement.  
++ Positive reinforcement can help encourage and maintain the informal caregiver’s engagement.
++ They clarified that our product's wedge revolves around the informal caregiver's involvement and that we have to pay special attention to how and what we capture from them. 
 
 # 10/03/17
 
