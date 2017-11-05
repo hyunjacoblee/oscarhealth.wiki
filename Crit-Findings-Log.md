@@ -1,4 +1,17 @@
-# GROUP B - 10/03/17
+# GROUP B
+
+# 10/31/17
+For Crit Two, we received feedback from professionals with backgrounds in VC, design, engineering, health and non-profit.  The focus of our conversation was on identifying essential components of our NCP and maintaining a high engagement level from our users. 
+
+Here are the key takeaways:
++ Their overall perception of our product was positive. We’re excited about including informal caregivers to help clinicians make better treatment decisions.
++ Critters suggested the concept of “caring at a distance” (e.g. allowing parents, children, etc. to receive health updates). 
++ They challenged us to come up with ways to make the product add value even when there’s little or no input from the patient. In other words, the product should be able to capture the value of the informal caregiver’s input independently from the patient. 
++ They noted that many informal caregivers find journalling about their experience with bipolar patients therapeutic and suggested making plugins that can receive data from other journal apps.
++ In order to keep engagement high, they suggested exploring the freemium model and third party APIs such as DopamineLabs.
++ Positive reinforcement can help encourage and maintain the informal caregiver’s engagement.  
+
+# 10/03/17
 
 We received positive feedback from the Cornell Tech alumni, who critiqued our idea and our current product.  
 
